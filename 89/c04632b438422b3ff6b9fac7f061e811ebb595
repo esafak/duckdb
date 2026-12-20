@@ -1,0 +1,19 @@
+.github/patches/extensions/httpfs/0013-update-connection-caching-s3-test-object.patch
+  s_3487445d8b9079::t_81943485505ba2 1-49
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "89c04632b438422b3ff6b9fac7f061e811ebb595",
+  "prompts": {},
+  "sessions": {
+    "s_3487445d8b9079": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d6a89b1bfffeLyOdNbTjgraOMM",
+        "model": "muse-ember-1.1"
+      },
+      "human_author": "Emre Şafak <3928300+esafak@users.noreply.github.com>"
+    }
+  }
+}
