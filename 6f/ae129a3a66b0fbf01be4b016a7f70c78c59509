@@ -1,0 +1,27 @@
+.github/patches/extensions/lance/0013-maintenance-parser-reset-deferral.patch
+  s_3487445d8b9079::t_b689daef2cfe18 1-17
+.github/patches/extensions/lance/0014-directory-inventory-schema-skip.patch
+  s_3487445d8b9079::t_d51924a614e90d 1-37
+.github/patches/extensions/lance/0015-secret-gate-test-expectations.patch
+  s_3487445d8b9079::t_fa981656b0d0be 1-66
+.github/patches/extensions/lance/0016-wide-decimal-test-expectations.patch
+  s_3487445d8b9079::t_4c5e9c9091b145 1-54
+.github/patches/extensions/lance/0017-runtime-filter-plan-regex.patch
+  s_3487445d8b9079::t_b28d14f4ce89a9 1-13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6fae129a3a66b0fbf01be4b016a7f70c78c59509",
+  "prompts": {},
+  "sessions": {
+    "s_3487445d8b9079": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d6a89b1bfffeLyOdNbTjgraOMM",
+        "model": "muse-ember-1.1"
+      },
+      "human_author": "Emre Şafak <3928300+esafak@users.noreply.github.com>"
+    }
+  }
+}
