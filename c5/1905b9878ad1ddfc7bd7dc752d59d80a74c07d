@@ -1,0 +1,14 @@
+test/optimizer/function_invocation_serialization.cpp
+  h_ea91e2db23540f 14,94-176
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c51905b9878ad1ddfc7bd7dc752d59d80a74c07d",
+  "prompts": {},
+  "humans": {
+    "h_ea91e2db23540f": {
+      "author": "Emre Şafak <3928300+esafak@users.noreply.github.com>"
+    }
+  }
+}
