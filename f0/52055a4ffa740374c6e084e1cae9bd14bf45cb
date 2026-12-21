@@ -1,0 +1,14 @@
+src/planner/logical_operator.cpp
+  h_ea91e2db23540f 359-361,363-365
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f052055a4ffa740374c6e084e1cae9bd14bf45cb",
+  "prompts": {},
+  "humans": {
+    "h_ea91e2db23540f": {
+      "author": "Emre Şafak <3928300+esafak@users.noreply.github.com>"
+    }
+  }
+}
