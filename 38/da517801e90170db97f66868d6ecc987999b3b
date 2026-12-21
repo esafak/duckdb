@@ -1,0 +1,14 @@
+.github/config/extensions/ducklake.cmake
+  h_ea91e2db23540f 1-6,11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "38da517801e90170db97f66868d6ecc987999b3b",
+  "prompts": {},
+  "humans": {
+    "h_ea91e2db23540f": {
+      "author": "Emre Şafak <3928300+esafak@users.noreply.github.com>"
+    }
+  }
+}
