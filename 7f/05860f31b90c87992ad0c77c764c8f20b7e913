@@ -1,0 +1,19 @@
+.github/patches/extensions/lance/0011-catalog-transaction-api.patch
+  s_2c2e8bd0f83763::t_9bdd9a0df56c34 27,38,43-46,50,59,69
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7f05860f31b90c87992ad0c77c764c8f20b7e913",
+  "prompts": {},
+  "sessions": {
+    "s_2c2e8bd0f83763": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d671160a6ffey96bZpWiSidikY",
+        "model": "muse-ember-1.1"
+      },
+      "human_author": "Emre Şafak <3928300+esafak@users.noreply.github.com>"
+    }
+  }
+}
